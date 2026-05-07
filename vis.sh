@@ -15,15 +15,15 @@ IMAGE_FOLDER="Fire-Detection-1/test/images"
 
 declare -A MODEL_MAP
 MODEL_MAP=(
-    # ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/FFCAYOLO/LargeFire_Vis/weights/best.pt"]="FFCAYOLO"
-    # ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/HyperYolo/LargeFire_Vis/weights/best.pt"]="HyperYolo"
-    # ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/IPSYolo/LargeFire_Vis/weights/best.pt"]="IPSYolo"
-    # ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/PETNet/LargeFire_Vis/weights/best.pt"]="PETNet"
-    # ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/StyloYA/LargeFire_Vis/weights/best.pt"]="StyloYA"
-    # ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/UAVYolo/LargeFire_Vis/weights/best.pt"]="UAVYolo"
-    # ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/ViTYolo/LargeFire_Vis/weights/best.pt"]="ViTYolo"
-    # ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/YOLOMS/LargeFire_Vis/weights/best.pt"]="YOLOMS"
-    # ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/YOLOSM/LargeFire_Vis/weights/best.pt"]="YOLOSM"
+    # ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/FFCAYOLO/LargeFire_Vis/weights/best.pt"]="FFCAYOLO"
+    # ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/HyperYolo/LargeFire_Vis/weights/best.pt"]="HyperYolo"
+    # ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/IPSYolo/LargeFire_Vis/weights/best.pt"]="IPSYolo"
+    # ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/PETNet/LargeFire_Vis/weights/best.pt"]="PETNet"
+    # ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/StyloYA/LargeFire_Vis/weights/best.pt"]="StyloYA"
+    # ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/UAVYolo/LargeFire_Vis/weights/best.pt"]="UAVYolo"
+    # ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/ViTYolo/LargeFire_Vis/weights/best.pt"]="ViTYolo"
+    # ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/YOLOMS/LargeFire_Vis/weights/best.pt"]="YOLOMS"
+    # ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/YOLOSM/LargeFire_Vis/weights/best.pt"]="YOLOSM"
     ["runs/train/SwinYoloAST7_exp/weights/best.pt"]="Ours"
 )
 

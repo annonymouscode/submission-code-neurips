@@ -3,7 +3,7 @@
 # --- Configuration ---
 
 # 1. Set the PYTHONPATH to include the ultralytics library
-export PYTHONPATH="/raid/tmp/shahid/new_yolo/ultralytics/:$PYTHONPATH"
+export PYTHONPATH="/raid/tmp/anonymous/new_yolo/ultralytics/:$PYTHONPATH"
 echo "PYTHONPATH set to: $PYTHONPATH"
 
 # 2. Define Global Paths and a single, global Experiment Name

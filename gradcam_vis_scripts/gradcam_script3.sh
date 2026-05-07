@@ -3,29 +3,29 @@
 # --- Configuration ---
 
 # 1. Set the PYTHONPATH to include the ultralytics library
-export PYTHONPATH="/raid/tmp/shahid/new_yolo/ultralytics/:$PYTHONPATH"
+export PYTHONPATH="/raid/tmp/anonymous/new_yolo/ultralytics/:$PYTHONPATH"
 echo "PYTHONPATH set to: $PYTHONPATH"
 
 # 2. Define common paths
 # Main folder to store all experiment outputs
-COMMON_BASE_OUTPUT_FOLDER="/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/3.Visualizations/LargeFire"
-IMAGE_FOLDER="/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/Fire-Detection-1/valid/images"
+COMMON_BASE_OUTPUT_FOLDER="/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/3.Visualizations/LargeFire"
+IMAGE_FOLDER="/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/Fire-Detection-1/valid/images"
 
 # 3. Create a map between model paths and their output folder names
 #    Syntax: ["/path/to/model.pt"]="output_folder_name"
 
 declare -A MODEL_MAP
 MODEL_MAP=(
-    ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/FFCAYOLO/LargeFire_Vis/weights/best.pt"]="FFCAYOLO"
-    ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/HyperYolo/LargeFire_Vis/weights/best.pt"]="HyperYolo"
-    ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/IPSYolo/LargeFire_Vis/weights/best.pt"]="IPSYolo"
-    ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/PETNet/LargeFire_Vis/weights/best.pt"]="PETNet"
-    ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/StyloYA/LargeFire_Vis/weights/best.pt"]="StyloYA"
-    ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/UAVYolo/LargeFire_Vis/weights/best.pt"]="UAVYolo"
-    ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/ViTYolo/LargeFire_Vis/weights/best.pt"]="ViTYolo"
-    ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/YOLOMS/LargeFire_Vis/weights/best.pt"]="YOLOMS"
-    ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/YOLOSM/LargeFire_Vis/weights/best.pt"]="YOLOSM"
-    # ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/Ours/Pets/weights/best.pt"]="Ours"
+    ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/FFCAYOLO/LargeFire_Vis/weights/best.pt"]="FFCAYOLO"
+    ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/HyperYolo/LargeFire_Vis/weights/best.pt"]="HyperYolo"
+    ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/IPSYolo/LargeFire_Vis/weights/best.pt"]="IPSYolo"
+    ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/PETNet/LargeFire_Vis/weights/best.pt"]="PETNet"
+    ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/StyloYA/LargeFire_Vis/weights/best.pt"]="StyloYA"
+    ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/UAVYolo/LargeFire_Vis/weights/best.pt"]="UAVYolo"
+    ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/ViTYolo/LargeFire_Vis/weights/best.pt"]="ViTYolo"
+    ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/YOLOMS/LargeFire_Vis/weights/best.pt"]="YOLOMS"
+    ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/YOLOSM/LargeFire_Vis/weights/best.pt"]="YOLOSM"
+    # ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/1.SOTA_PAPERS/Ours/Pets/weights/best.pt"]="Ours"
 )
 
 # --- Script Execution ---

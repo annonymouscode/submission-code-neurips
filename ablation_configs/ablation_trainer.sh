@@ -3,11 +3,11 @@
 # --- Configuration ---
 
 # 1. Set the PYTHONPATH to include the ultralytics library
-export PYTHONPATH="/raid/tmp/shahid/new_yolo/ultralytics/:$PYTHONPATH"
+export PYTHONPATH="/raid/tmp/anonymous/new_yolo/ultralytics/:$PYTHONPATH"
 echo "PYTHONPATH set to: $PYTHONPATH"
 
 # 2. Define Global Paths and a single, global Experiment Name
-DATASET_YAML_PATH="/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/Fire-Detection-1/data.yaml"
+DATASET_YAML_PATH="/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/Fire-Detection-1/data.yaml"
 EXPERIMENT_NAME="LargeFire" # This name will be used for ALL training runs.
 
 echo "Global dataset YAML: $DATASET_YAML_PATH"
@@ -17,10 +17,10 @@ echo "Global experiment name: $EXPERIMENT_NAME"
 #    Syntax: ["/path/to/model.yaml"]="/path/to/project_output_folder"
 declare -A TRAINING_MAP
 TRAINING_MAP=(
-    ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/ablation_configs/wo_ast.yaml"]="0.Ablations/WO_AST"
-    ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/ablation_configs/wo_cta.yaml"]="0.Ablations/WO_CTA"
-    # ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/ablation_configs/wo_faa.yaml"]="0.Ablations/WO_FAA"
-    ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/ablation_configs/wo_seb.yaml"]="0.Ablations/WO_SEB"
+    ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/ablation_configs/wo_ast.yaml"]="0.Ablations/WO_AST"
+    ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/ablation_configs/wo_cta.yaml"]="0.Ablations/WO_CTA"
+    # ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/ablation_configs/wo_faa.yaml"]="0.Ablations/WO_FAA"
+    ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/ablation_configs/wo_seb.yaml"]="0.Ablations/WO_SEB"
 
 )
 

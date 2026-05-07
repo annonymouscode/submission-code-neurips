@@ -3,27 +3,27 @@
 # --- Configuration ---
 
 # 1. Set the PYTHONPATH to include the ultralytics library
-export PYTHONPATH="/raid/tmp/shahid/new_yolo/ultralytics/:$PYTHONPATH"
+export PYTHONPATH="/raid/tmp/anonymous/new_yolo/ultralytics/:$PYTHONPATH"
 echo "PYTHONPATH set to: $PYTHONPATH"
 
 # 2. Define common paths
 # Main folder to store all experiment outputs
-COMMON_BASE_OUTPUT_FOLDER="/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/3.Visualizations/LargeFire"
-IMAGE_FOLDER="/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/Fire-Detection-1/valid/images"
+COMMON_BASE_OUTPUT_FOLDER="/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/3.Visualizations/LargeFire"
+IMAGE_FOLDER="/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/Fire-Detection-1/valid/images"
 
 # 3. Create a map between model paths and their output folder names
 #    Syntax: ["/path/to/model.pt"]="output_folder_name"
 
 declare -A MODEL_MAP
 MODEL_MAP=(
-    ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/2.Baselines/v3/LargeFire_Vis/weights/best.pt"]="v3"
-    ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/2.Baselines/v11/LargeFire_Vis/weights/best.pt"]="v11"
-    ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/2.Baselines/v12/LargeFire_Vis/weights/best.pt"]="v12"
-    ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/2.Baselines/v4/LargeFire_Vis/weights/best.pt"]="v4"
-    ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/2.Baselines/v6/LargeFire_Vis/weights/best.pt"]="v6"
-    ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/2.Baselines/v8/LargeFire_Vis/weights/best.pt"]="v8"
-    ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/2.Baselines/v9/LargeFire_Vis/weights/best.pt"]="v9"
-    ["/raid/tmp/shahid/new_yolo/ultralytics/ultralytics/2.Baselines/v10/LargeFire_Vis/weights/best.pt"]="v10"
+    ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/2.Baselines/v3/LargeFire_Vis/weights/best.pt"]="v3"
+    ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/2.Baselines/v11/LargeFire_Vis/weights/best.pt"]="v11"
+    ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/2.Baselines/v12/LargeFire_Vis/weights/best.pt"]="v12"
+    ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/2.Baselines/v4/LargeFire_Vis/weights/best.pt"]="v4"
+    ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/2.Baselines/v6/LargeFire_Vis/weights/best.pt"]="v6"
+    ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/2.Baselines/v8/LargeFire_Vis/weights/best.pt"]="v8"
+    ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/2.Baselines/v9/LargeFire_Vis/weights/best.pt"]="v9"
+    ["/raid/tmp/anonymous/new_yolo/ultralytics/ultralytics/2.Baselines/v10/LargeFire_Vis/weights/best.pt"]="v10"
 )
 
 # --- Script Execution ---
