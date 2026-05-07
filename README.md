@@ -53,5 +53,4 @@ bash vis.sh
 The heatmaps will be saved in `runs/heatmaps/`.
 
 ---
-*Note: This project is a customized version of the Ultralytics YOLOv8/v11 framework. Core files in `nn/`, `utils/`, and `engine/` have been optimized for Swin-transformer architectures.*
 "# submission-code-neurips" 
