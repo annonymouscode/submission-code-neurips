@@ -1,25 +1,4 @@
-# MD-YoloFormer
-
-MD-YoloFormer is a state-of-the-art object detection framework based on the YOLO architecture, integrating advanced components like Swin Transformers and custom attention mechanisms.
-
-## Project Structure
-
-- `paper_configs/`: Contains model configuration files (YAML) described in the paper.
-- `nn/`: Core neural network modules and task definitions.
-- `models/`: High-level model wrappers.
-- `cfg/`: Configuration for datasets and defaults.
-- `train.py`: Main entry point for training.
-- `inference.py`: Main entry point for inference.
-
-## Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone <repository-url>
-   cd MD-YoloFormer
-   ```
-
-2. **Install dependencies:**
+1. **Install dependencies:**
    It is recommended to use a virtual environment or Conda.
    ```bash
    pip install -r requirements.txt
